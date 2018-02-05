@@ -1,0 +1,1 @@
+Cloud FTP Bridge will begin executing workflows immediately after the polling service is started. After all workflows are executed, the service will wait `n` seconds before running all workflows again (where `n` is the **PollingInterval** setting from `appsettings.json`). The default polling interval is `30` seconds.
