@@ -1,0 +1,1 @@
+Copyright &copy; 2017, TrueCommerce, Inc.
