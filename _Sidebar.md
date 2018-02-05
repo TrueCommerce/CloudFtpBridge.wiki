@@ -6,4 +6,3 @@
 ### Advanced
 * [Logging](logging)
 * [Setting Polling Interval](setting-polling-interval)
-* [Copying a Configuration](copying-a-configuration)
