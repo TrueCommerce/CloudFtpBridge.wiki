@@ -1,3 +1,9 @@
+> **v3.0.0 and later**
+
+Cloud FTP Bridge writes log files to `%PROGRAMDATA%\TrueCommerce\PSGEngineering\CloudFtpBridge\v3\Logs` (typically expands to `C:\ProgramData\TrueCommerce\PSGEngineering\CloudFtpBridge\v3\Logs`). Logging is configured in the **Logging** section of the `appsettings.Production.json` file found in the Cloud FTP Bridge installation directory. For information on how to adjust log levels, see the [Microsoft ASP.NET Core documentation](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/logging/?view=aspnetcore-5.0#configure-logging).
+
+> **v2.7.0 and earlier**
+
 Cloud FTP Bridge writes log files to `%PROGRAMDATA%\TrueCommerce\PSGEngineering\Logging` (typically expands to `C:\ProgramData\TrueCommerce\PSGEngineering\Logging`). Logging is configured in the **Logging** section of the `appsettings.json` file found in the Cloud FTP Bridge installation directory. Below are the default settings:
 
 * **MinimumLogLevel:** `Debug`
