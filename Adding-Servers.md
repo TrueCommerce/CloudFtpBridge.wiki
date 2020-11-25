@@ -1,3 +1,9 @@
+> **v3.0.0 and later**
+
+The concept of servers was removed in **v3.0.0**.
+
+> **v2.7.0 and earlier**
+
 1. In the Cloud FTP Bridge UI, navigate to the **Servers** tab.
 
 2. Click **Add Server** in the lower-left corner.
