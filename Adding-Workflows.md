@@ -1,3 +1,19 @@
+> **v3.0.0 and later**
+
+1. Open the Cloud FTP Bridge admin panel in a browser and navigate to the **Workflows** page.
+
+2. Click **New Workflow** in the lower-left corner.
+
+3. Provide a workflow name. This is simply a display name, so it can be anything descriptive.
+
+4. Choose a **Source File System**. This is the location file will be transferred FROM by the workflow. Available settings will change based on the selected file system type.
+
+5. Choose a **Destination File System**. This is the location file will be transferred TO by the workflow. Available settings will change based on the selected file system type.
+
+6. Click **Save**
+
+> **v2.7.0 and earlier**
+
 1. In the Cloud FTP Bridge UI, navigate to the **Workflows** tab.
 
 2. Click **Add Workflow** in the lower-left corner.
