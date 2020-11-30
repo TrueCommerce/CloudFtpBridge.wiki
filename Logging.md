@@ -1,4 +1,49 @@
-Cloud FTP Bridge writes log files to `%PROGRAMDATA%\TrueCommerce\PSGEngineering\CloudFtpBridge\v3\Logs` (typically expands to `C:\ProgramData\TrueCommerce\PSGEngineering\CloudFtpBridge\v3\Logs`). Logging is configured in the **Logging** section of the `appsettings.Production.json` file found in the Cloud FTP Bridge installation directory. For information on how to adjust log levels, see the [Microsoft ASP.NET Core documentation](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/logging/?view=aspnetcore-5.0#configure-logging).
+### Log File Location
+
+Cloud FTP Bridge writes log files to `%PROGRAMDATA%\TrueCommerce\PSGEngineering\CloudFtpBridge\v3\Logs` (typically expands to `C:\ProgramData\TrueCommerce\PSGEngineering\CloudFtpBridge\v3\Logs`).
+
+### Changing Logging Level
+
+By default, the bridge will only log `Warning` and `Error` events to the log. If you are troubleshooting an issue and need to log `Debug` and `Information` events, you can modify `appsettings.Production.json` (typically found in `C:\Program Files\True Commerce\PSG Engineering\Cloud FTP Bridge`) to do so.
+
+1. Open `appsettings.Production.json` in a text editor.
+
+2. Under the **Logging** section, change the **Default** and **CloudFtpBridge** properties to the desired log level.
+
+#### Default Configuration
+
+```json
+{
+  "DetailedErrors": false,
+  "Logging": {
+    "LogLevel": {
+      "Default": "Warning",
+      "CloudFtpBridge": "Warning",
+      "Microsoft": "Warning",
+      "Microsoft.Hosting.Lifetime": "Warning"
+    }
+  }
+}
+```
+
+#### Example "Debug" Configuration
+
+```json
+{
+  "DetailedErrors": false,
+  "Logging": {
+    "LogLevel": {
+      "Default": "Debug",
+      "CloudFtpBridge": "Debug",
+      "Microsoft": "Warning",
+      "Microsoft.Hosting.Lifetime": "Warning"
+    }
+  }
+}
+```
+
+### Advanced Configuration
+For more information on how to adjust log levels, see the [Microsoft ASP.NET Core documentation](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/logging/?view=aspnetcore-5.0#configure-logging).
 
 ***
 
