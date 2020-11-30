@@ -1,8 +1,7 @@
-> **v3.0.0 and later**
-
 The concept of servers was removed in **v3.0.0**.
 
-> **v2.7.0 and earlier**
+<details>
+<summary>v2.7.0 and earlier</summary>
 
 1. In the Cloud FTP Bridge UI, navigate to the **Servers** tab.
 
@@ -17,3 +16,4 @@ The concept of servers was removed in **v3.0.0**.
 6. Provide the username and password that should be used when connecting to this FTP server.
 
 7. Click **Save**.
+</details>
