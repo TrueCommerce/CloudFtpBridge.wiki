@@ -29,3 +29,7 @@ The log tracks each file through 10 possible stages of the transfer process. Bel
 ### Note Regarding File Identification
 
 Because each file name is not guaranteed to be unique across runs, the log may display some confusing results if a file with the same name has been transferred more than once - particularly if it fails during one of the runs. When the log data is pulled, entries are sorted by date/time, grouped by file name, then sorted by file stage. We recommend taking note of the entry's timestamp if the stages of a file seem out of order in the log.
+
+### Log Retention
+
+By default, log entries will be kept for 90 days before being automatically purged. To manually purge the log, stop the service (`net stop TcCloudFtpBridge`), delete `AuditLog.db` and `AuditLog-log.db` from `C:\ProgramData\TrueCommerce\PSGEngineering\CloudFtpBridge\v3`, then restart the service (`net start TcCloudFtpBridge`).
