@@ -1,5 +1,7 @@
 The concept of servers was removed in **v3.0.0**.
 
+***
+
 <details>
 <summary>v2.7.0 and earlier</summary>
 
