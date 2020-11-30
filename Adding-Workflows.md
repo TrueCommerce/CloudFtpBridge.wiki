@@ -1,5 +1,3 @@
-> **v3.0.0 and later**
-
 1. Open the Cloud FTP Bridge admin panel in a browser and navigate to the **Workflows** page.
 
 2. Click **New Workflow** in the lower-left corner.
@@ -12,7 +10,10 @@
 
 6. Click **Save**
 
-> **v2.7.0 and earlier**
+***
+
+<details>
+<summary>v2.7.0 and earlier</summary>
 
 1. In the Cloud FTP Bridge UI, navigate to the **Workflows** tab.
 
@@ -31,3 +32,4 @@
 8. *Optionally* provide a file name filter. Filters are any valid [regular expression](https://docs.microsoft.com/en-us/dotnet/standard/base-types/regular-expression-language-quick-reference). Each file name in the source folder will be tested against the expression and names that do not match will be ignored.
 
 9. Click **Save**.
+</details>
