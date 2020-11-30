@@ -1,4 +1,4 @@
-As of **v3.0.0**, files are no longer staged in processing, failed, or archive directories. Instead, the audit log should be used to track file transfer progress.
+As of **v3.0.0**, files are no longer staged in processing, failed, or archive directories. Instead, the [audit log](audit-log) should be used to track file transfer progress.
 
 ***
 
