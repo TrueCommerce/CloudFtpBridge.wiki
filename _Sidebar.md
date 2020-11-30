@@ -2,6 +2,7 @@
 * [Adding Servers](adding-servers)
 * [Adding Workflows](adding-workflows)
 * [Configuring Alerts](configuring-alerts)
+* [Audit Log](audit-log)
 
 ### Advanced
 * [Logging](logging)
