@@ -10,6 +10,8 @@ By default, the bridge will only log `Warning` and `Error` events to the log. If
 
 2. Under the **Logging** section, change the **Default** and **CloudFtpBridge** properties to the desired log level.
 
+3. Restart the `CloudFtpBridge` service.
+
 #### Default Configuration
 
 ```json
