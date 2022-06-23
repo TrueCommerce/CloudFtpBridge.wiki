@@ -4,4 +4,4 @@
 
 ***
 
-Copyright &copy; 2017, TrueCommerce, Inc.
+<p align="center">Copyright &copy; 2017, TrueCommerce, Inc.</p>
